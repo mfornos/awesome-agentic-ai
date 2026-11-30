@@ -29,6 +29,8 @@ End-to-end stacks and core frameworks for agentic systems.
 
 > You run the full agent runtime yourself. No managed orchestration backend.
 
+- [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK that gives every agent its own Linux microVM as a sandbox, so it can install software, run code and keep files without touching the host. Languages: Python, Node.js, Rust.
+
 - [Akka](https://akka.io/) - Actor-based platform for building distributed, fault-tolerant agent systems. Strong fit for long-running, concurrent, and highly reliable agents. Languages: Scala, Java.
 
 - [Any Agent](https://github.com/mozilla-ai/any-agent) - A single interface to use and evaluate different agent frameworks. Language: Python.
@@ -76,6 +78,7 @@ Platforms providing compute, GPU resources, and isolation for running AI workloa
 - [Google Cloud AI + Vertex AI](https://cloud.google.com/vertex-ai) - Managed AI compute infrastructure and orchestration for ML workloads, including GPUs/TPUs, secure isolation, and scaling.
 - [Modal](https://modal.com/) - Managed AI compute infrastructure for running AI workloads at scale, with GPU acceleration, networking isolation, and integration with other services.
 - [Nebius](https://nebius.com/) - AI-native cloud platform with high-performance GPU clusters, managed infrastructure, observability, and deployment tools. Ideal for scaling agentic systems or large AI workloads in production.
+- [virtx](https://github.com/brekkylab/virtx) - Open-source microVM sandbox for AI agents that runs disposable Linux VMs on your machine, on a server you run, or on virtx cloud, with no Docker or daemon to set up.
 
 ## Data Management
 
