@@ -16,7 +16,6 @@ This list focuses on the abstractions and infrastructure that make such systems 
 - [Language Models](#language-models)
 - [State, Retrieval & Coordination Infrastructure](#state-retrieval--coordination-infrastructure)
 - [Evaluation, Observability & Safety](#evaluation-observability--safety)
-- [Principles](#principles)
 - [Theory](#theory)
 - [Design](#design)
 - [Hardware Accelerators](#hardware-accelerators)
@@ -87,9 +86,10 @@ Platforms providing compute, GPU resources, and isolation for running AI workloa
 
 Protocols and conventions enabling interoperability.
 
-- [Agent2Agent Protocol (A2A)](https://github.com/a2aproject/A2A) - An open protocol enabling communication and interoperability between opaque agentic applications.
-- [Gymnasium](https://gymnasium.farama.org/) - An API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities.
-- [Model Context Protocol (MCP)](https://github.com/awesome-agentic-ai/mcp) - An open-source standard for connecting AI applications to external systems.
+- [Agentic AI Foundation](https://aaif.io/) - Neutral, open foundation under the Linux Foundation that hosts open protocols and open source projects for agentic AI, including the Model Context Protocol (MCP), goose, AGENTS.md, Agent2Agent (A2A) and agentgateway.
+- [Agent2Agent Protocol (A2A)](https://github.com/a2aproject/A2A) - Open protocol enabling communication and interoperability between opaque agentic applications.
+- [Gymnasium](https://gymnasium.farama.org/) - API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities.
+- [Model Context Protocol (MCP)](https://github.com/awesome-agentic-ai/mcp) - Open-source standard for connecting AI applications to external systems.
 
 ### Open Economic & Micropayment Standards
 
@@ -179,28 +179,6 @@ Protect against malicious inputs via model alignment, prompt filtering, or human
 - [OpenAI Evals](https://github.com/openai/evals) - Behavioral testing framework for multi-step workflows, including safety checks.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Compare prompts, models, and configurations with reproducible tests.
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluation toolkit for retrieval-augmented and multi-step agent behavior.
-
-## Principles
-
-Foundational principles for building robust, auditable, and autonomous agentic systems:
-
-**Goal-Directed Control Loops**  
-Agents operate in continuous perceive-reason-act cycles with built-in monitoring, failure detection, and corrective feedback, rather than one-shot generation.
-
-**Tool-First Reasoning**  
-External tools, APIs, and executables are first-class components of reasoning, not post-processing steps.
-
-**Explicit, Versioned State**  
-Plans, memory, and internal representations are structured, observable, and versioned to support durability, replay, and auditing.
-
-**Composable & Modular Architecture**  
-Complex behavior emerges from coordinating specialized agents, skills, and workflows, not monolithic prompt chains.
-
-**Traceable & Evaluatable Behavior**  
-All actions and decisions are logged, reproducible, and measurable to enable regression testing, auditing, and optimization.
-
-**Safety & Constraint Awareness**  
-Agents operate within explicit safety, correctness, and resource constraints that bound autonomy and prevent catastrophic behavior.
 
 ## Theory
 
