@@ -89,7 +89,10 @@ Protocols and conventions enabling interoperability.
 - [Agentic AI Foundation](https://aaif.io/) - Neutral, open foundation under the Linux Foundation that hosts open protocols and open source projects for agentic AI, including the Model Context Protocol (MCP), goose, AGENTS.md, Agent2Agent (A2A) and agentgateway.
 - [Agent2Agent Protocol (A2A)](https://github.com/a2aproject/A2A) - Open protocol enabling communication and interoperability between opaque agentic applications.
 - [Gymnasium](https://gymnasium.farama.org/) - API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities.
-- [Model Context Protocol (MCP)](https://github.com/awesome-agentic-ai/mcp) - Open-source standard for connecting AI applications to external systems.
+- [Model Context Protocol (MCP)](https://modelcontextprotocol.io) - Open protocol standardizing how applications and agents expose context, tools, and prompts to LLMs.
+- [Mutual TLS (mTLS)](https://www.rfc-editor.org/info/rfc9846/) - Cryptographic transport standard using X.509 certificates to mutually authenticate agents, MCP servers, and downstream services without static bearer tokens.
+- [OpenID Connect (OIDC)](https://openid.net) - Identity layer on top of OAuth 2.0 used to issue short-lived, verifiable JWTs for agent authentication, user delegation, and workload identity federation.
+- [SPIFFE](https://spiffe.io) - CNCF standard for workload identity that defines platform-agnostic cryptographic IDs (JWT-SVIDs and X.509-SVIDs) for zero-secret service and agent authentication.
 
 ### Open Economic & Micropayment Standards
 
@@ -143,6 +146,13 @@ Protocols and conventions enabling interoperability.
 - [Qdrant](https://qdrant.tech/) - Production-ready vector DB with payload support.
 - [Weaviate](https://github.com/weaviate/weaviate) - Open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database.
 
+### Gateways & Tool Routing
+
+> Infrastructure mediating traffic, protocol translation, and policy enforcement between agents, models, and MCP/A2A endpoints.
+
+- [Agentgateway](https://agentgateway.dev) - Linux Foundation open-source data plane built on Envoy/Rust for securing, routing, and observing Agent-to-Agent (A2A) and Model Context Protocol (MCP) traffic.
+- [Envoy Proxy](https://envoyproxy.io) - CNCF edge and service proxy that enforces mTLS, validates OIDC/JWTs, and delegates fine-grained policy checks (`ext_authz`) in front of MCP servers and tool APIs.
+
 ### Workflow & Temporal Control
 
 - [Conductor](https://github.com/conductor-oss/conductor) - Agentic workflow engine with native AI plan support and durable execution.
@@ -152,26 +162,6 @@ Protocols and conventions enabling interoperability.
 
 Robust agentic systems require continuous evaluation, traceable behavior, and enforced safety constraints. These aspects are inseparable: observability enables evaluation, which enables safe autonomous operation.
 
-### Key Capabilities
-
-**Tracing & Observability**  
-Log all decisions, tool calls, and state changes. Enable replay and auditing for debugging and regression testing.
-
-**Behavioral Evaluation**  
-Test agent workflows, plans, and tool usage against task-specific metrics or rules. Include safety and constraint checks.
-
-**Replay & Regression**  
-Deterministically replay historical agent runs to detect regressions or unintended behavior.
-
-**Automated Judging & Constraint Enforcement**  
-Scale evaluations with rule-based or model-as-judge scoring. Enforce safety, cost, and correctness boundaries programmatically.
-
-**Sandboxing & Access Control**  
-Agents should execute external actions (code, APIs, system operations) in controlled, permissioned environments. Apply least-privilege access, secrets management, and failure containment.
-
-**Jailbreak & Prompt Injection Mitigation**  
-Protect against malicious inputs via model alignment, prompt filtering, or human-in-the-loop supervision.
-
 ### Evaluation & Observability
 
 - [Maxim](https://maxim.ai/) - End-to-end evaluation and observability platform.
@@ -179,6 +169,14 @@ Protect against malicious inputs via model alignment, prompt filtering, or human
 - [OpenAI Evals](https://github.com/openai/evals) - Behavioral testing framework for multi-step workflows, including safety checks.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Compare prompts, models, and configurations with reproducible tests.
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluation toolkit for retrieval-augmented and multi-step agent behavior.
+
+### Identity & Credential Brokering
+
+> Open-source workload identity, token exchange, and secret-brokering infrastructure so agents authenticate without static keys in context.
+
+- [Infisical](https://infisical.com) - Open-source secrets management and agent credential vault that injects real API keys and tokens at the HTTP/MCP proxy layer so raw secrets never enter agent context.
+- [OpenBao](https://openbao.org) - Linux Foundation open-source fork of HashiCorp Vault that validates workload identities (OIDC, Kubernetes, cloud IAM) to mint dynamic, short-lived credentials on demand.
+- [SPIRE](https://spiffe.io) - Open-source reference runtime for SPIFFE that attests workload environments and issues short-lived cryptographic identities (JWT-SVIDs and X.509-SVIDs) for zero-secret agent authentication.
 
 ## Theory
 
