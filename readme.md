@@ -164,6 +164,7 @@ Robust agentic systems require continuous evaluation, traceable behavior, and en
 
 ### Evaluation & Observability
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded agent traces for tool calls, approvals and reply claims, with no LLM judge.
 - [Maxim](https://maxim.ai/) - End-to-end evaluation and observability platform.
 - [Monocle](https://github.com/monocle2ai/monocle) - GenAI-specific observability layer built on OpenTelemetry.
 - [OpenAI Evals](https://github.com/openai/evals) - Behavioral testing framework for multi-step workflows, including safety checks.
