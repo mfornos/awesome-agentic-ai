@@ -157,6 +157,7 @@ Protocols and conventions enabling interoperability.
 
 - [Conductor](https://github.com/conductor-oss/conductor) - Agentic workflow engine with native AI plan support and durable execution.
 - [Temporal](https://temporal.io/) - Durable workflow engine for orchestrating long-running agent processes.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Evaluation, Observability & Safety
 
