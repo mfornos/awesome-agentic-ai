@@ -28,6 +28,8 @@ End-to-end stacks and core frameworks for agentic systems.
 
 > You run the full agent runtime yourself. No managed orchestration backend.
 
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Local-first MIT Python containment runtime for autonomous AI agents with Docker sandboxing, human approval gates, and 9 native tools. Language: Python.
+
 - [Akka](https://akka.io/) - Actor-based platform for building distributed, fault-tolerant agent systems. Strong fit for long-running, concurrent, and highly reliable agents. Languages: Scala, Java.
 
 - [Any Agent](https://github.com/mozilla-ai/any-agent) - A single interface to use and evaluate different agent frameworks. Language: Python.
